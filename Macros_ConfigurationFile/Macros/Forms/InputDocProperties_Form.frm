@@ -14,6 +14,10 @@ Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
 
+Private Sub Label3_Click()
+
+End Sub
+
 ' 2025-04-06 by ms and AI
 Private Sub UserForm_Initialize()
     Dim doc As Document:        Set doc = ActiveDocument
