@@ -21,7 +21,7 @@ All the code stored in this directory is licensed according to MIT license. See 
 
 Microsoft Word over the years is still de facto standard in many companies. It is like sacred mountain Uluru (Australia): to most users untamed, strange, complex.
 
-![Microsoft Word book cover](MicrosoftWord_IntroductionToConfiguration_Files/20260318_CoverPage.png)
+![Microsoft Word book cover](MicrosoftWord_IntroductionToConfiguration_Files/20260311_Word_BookCover.png)
 
 The book source file is on purpose written in Microsoft Word format DOCX. This file is pretty big in volume, multipage document. It contains such formatting features like:
 - multilevel lists
