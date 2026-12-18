@@ -19,11 +19,12 @@ All the code stored in this directory is licensed according to MIT license. See 
 
 # The book  
 
-Microsoft Word over the years is still de facto standard in many companies. It is like sacred mountain Uluru (Australia): to most users untamed, strange, complex.
+Microsoft Word over the years has been the de facto standard in many companies. It is like the sacred mountain Uluru (Australia): to most users, untamed, strange, and complex.
 
 ![Microsoft Word book cover](MicrosoftWord_IntroductionToConfiguration_Files/20260311_Word_BookCover.png)
 
-The book source file is on purpose written in Microsoft Word format DOCX. This file is pretty big in volume, multipage document. It contains such formatting features like:
+Over the years as a senior technical writer, I was forced to use Microsoft Word for my professional activities. Because of this experience I've gathered knowledge, I decided to share with others. There are literally hundreds of VBA macros, which are connected into one ecosystem, dedicated to a purpose described in this book.
+The book source file is on purpose written in Microsoft Word format (DOCX). This file is pretty big in volume, a multipage document. It contains such formatting features as
 - multilevel lists
 - lists of content 
 - pictures on canvas 
@@ -34,12 +35,11 @@ The book source file is on purpose written in Microsoft Word format DOCX. This f
 
 It could be used as a field test for your learning experience.
 
-This repository gathers:
+This accompanying GitHub repository gathers:
 - manual: *MicrosoftWord_ConfigurationManual.docx*, which should explain, how to use content of this repository
 - VBA code 
 - other files which create Microsoft Word environment
 
-Over the years as a senior technical writer I was forced to use Microsoft Word for my professional activities. Because of this experience I've gathered knowledge I decided to share with others. There are literally hundreds of VBA macros, which are connected together into one ecosystem, dedicated to a purpose described in this book.
 
 I hope you enjoy it and maybe find it useful to some degree. If so, please share your comment and experience.
 
